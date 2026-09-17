@@ -67,10 +67,10 @@ h1 > .dashicons, h2 > .dashicons, h3 > .dashicons{
     flex-wrap: wrap;
 }
 .ufw_tabs a {
-    padding: 10px 20px;
-    background: #ffffff;
+    padding: 7px 15px;
+    background: #f7f7f7;
     display: inline-block;
-    font-size: 14px;
+    font-size: 13px;
     text-decoration: none;
     border-right: 1px solid #dfdfdf;
     border-top: 2px solid #fff;
@@ -80,7 +80,7 @@ h1 > .dashicons, h2 > .dashicons, h3 > .dashicons{
 }
 .ufw_tabs li.active a{
     border-top-color: inherit;
-    background: #f7f7f7;
+    background: #fff;
 }
 .ufw_tabs a .dashicons {
     margin: 0 10px 0 0;

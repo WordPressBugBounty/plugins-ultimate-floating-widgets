@@ -24,9 +24,13 @@ class UFW_Display{
     }
 
     public static function add_widget_box(){
+
+        if( is_admin() || ( defined( 'IFRAME_REQUEST' ) && IFRAME_REQUEST ) ){
+            return;
+        }
         
         wp_reset_query();
-        
+
         $widget_boxes = Ultimate_Floating_Widgets::list_all();
         
         foreach( $widget_boxes as $id => $opts ){

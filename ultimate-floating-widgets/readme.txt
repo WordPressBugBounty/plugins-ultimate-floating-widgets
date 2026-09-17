@@ -7,8 +7,8 @@ Donate link: https://www.paypal.me/vaakash/
 License: GPLv2 or later
 Requires PHP: 5.3
 Requires at least: 4.6
-Tested up to: 6.7.1
-Stable tag: 3.0
+Tested up to: 7.1
+Stable tag: 3.1
 
 Create sticky / fixed / popup bubble and flyout sidebars and add your widgets to it.
 
@@ -133,6 +133,12 @@ Please visit the [plugin documentation page](https://www.aakashweb.com/docs/ulti
 
 
 ## Changelog
+
+### 3.1
+* Fix: Hide UFW widgets in legacy widgets preview.
+* Fix: Add a WordPress execution guard for safer plugin loading.
+* Fix: Minor admin UI enhancements.
+* Fix: Support for WordPress 7.1.
 
 ### 3.0
 * New: Option to auto trigger only on specific device.
