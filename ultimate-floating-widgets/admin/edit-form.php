@@ -414,7 +414,7 @@ class UFW_Admin_Edit_Form{
             array( 'Dedicated close button icon', $opts->field( 'text', array(
                 'name' => 'ufw_wb_close_icon',
                 'value' => $values['wb_close_icon'],
-                'helper' => '<strong>For icon font:</strong> Open <a href="https://fontawesome.com/v6/search?o=r&m=free" target="_blank">font awesome 6 page</a>, search for an icon and paste the icon code. Example: <code>fas fa-times</code>'
+                'helper' => '<strong>For icon font:</strong> Open <a href="https://fontawesome.com/search?ic=free-collection" target="_blank">font awesome page</a>, search for an icon and paste the icon code. Example: <code>fas fa-times</code>'
             )), 'data-conditioner data-condr-input="[name=ufw_wb_close_btn]" data-condr-value="yes" data-condr-action="simple?show:hide" data-condr-events="change"'),
 
         ));
@@ -547,7 +547,7 @@ class UFW_Admin_Edit_Form{
             array( 'Open icon', $opts->field( 'text', array(
                 'name' => 'ufw_btn_icon',
                 'value' => $values['btn_icon'],
-                'helper' => '<strong>For icon font:</strong> Open <a href="https://fontawesome.com/v6/search?o=r&m=free" target="_blank">font awesome 6 page</a>, search for an icon and paste the icon code. Example: <code>fab fa-whatsapp</code><br/>
+                'helper' => '<strong>For icon font:</strong> Open <a href="https://fontawesome.com/search?ic=free-collection" target="_blank">font awesome page</a>, search for an icon and paste the icon code. Example: <code>fab fa-whatsapp</code><br/>
                 <strong>For custom image:</strong> Enter the URL of the icon. Example: <code>https://mywebsite.com/image/icon.png</code>'
             )), 'data-conditioner data-condr-input="[name=ufw_btn_type]" data-condr-value="icon" data-condr-action="pattern?show:hide" data-condr-events="change"'),
             
@@ -562,7 +562,7 @@ class UFW_Admin_Edit_Form{
             array( 'Close icon', $opts->field( 'text', array(
                 'name' => 'ufw_btn_close_icon',
                 'value' => $values['btn_close_icon'],
-                'helper' => '<strong>For icon font:</strong> Open <a href="https://fontawesome.com/v6/search?o=r&m=free" target="_blank">font awesome 6 page</a>, search for an icon and paste the icon code. Example: <code>fas fa-times</code><br/>
+                'helper' => '<strong>For icon font:</strong> Open <a href="https://fontawesome.com/search?ic=free-collection" target="_blank">font awesome page</a>, search for an icon and paste the icon code. Example: <code>fas fa-times</code><br/>
                 <strong>For custom image:</strong> Enter the URL of the icon. Example: <code>https://mywebsite.com/image/close.png</code>'
             )), 'data-conditioner data-condr-input="[name=ufw_btn_type]" data-condr-value="icon" data-condr-action="pattern?show:hide" data-condr-events="change"'),
             

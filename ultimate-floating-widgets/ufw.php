@@ -2,7 +2,7 @@
 /*
 Plugin Name: Ultimate floating widgets
 Plugin URI: https://www.aakashweb.com/wordpress-plugins/ultimate-floating-widgets/
-Version: 3.1
+Version: 3.2
 Author: Aakash Chakravarthy
 Author URI: https://www.aakashweb.com/
 Description: Add WordPress widgets to sticky/floating popup bubble and flyout sidebars.
@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
-define( 'UFW_VERSION', '3.1' );
+define( 'UFW_VERSION', '3.2' );
 define( 'UFW_PATH', plugin_dir_path( __FILE__ ) ); // All have trailing slash
 define( 'UFW_URL', plugin_dir_url( __FILE__ ) );
 define( 'UFW_ADMIN_URL', trailingslashit( plugin_dir_url( __FILE__ ) . 'admin' ) );

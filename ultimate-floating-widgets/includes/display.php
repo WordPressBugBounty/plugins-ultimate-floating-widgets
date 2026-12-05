@@ -19,7 +19,7 @@ class UFW_Display{
         wp_enqueue_style( 'ufw-anim', UFW_URL . 'public/css/animate.min.css' );
         wp_enqueue_script( 'ufw-script', UFW_URL . 'public/js/script.js', array( 'jquery' ), UFW_VERSION );
         
-        wp_enqueue_style( 'ufw-fontawesome', 'https://use.fontawesome.com/releases/v6.7.2/css/all.css' );
+        wp_enqueue_style( 'ufw-fontawesome', 'https://use.fontawesome.com/releases/v7.3.1/css/all.css' );
         
     }
 

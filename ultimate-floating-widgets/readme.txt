@@ -5,10 +5,10 @@ Plugin URI: https://www.aakashweb.com/wordpress-plugins/ultimate-floating-widget
 Tags: sidebar, fixed sidebar, sticky sidebar, floating sidebar, sticky widget
 Donate link: https://www.paypal.me/vaakash/
 License: GPLv2 or later
-Requires PHP: 5.3
+Requires PHP: 7.0
 Requires at least: 4.6
-Tested up to: 7.1
-Stable tag: 3.1
+Tested up to: 7.2
+Stable tag: 3.2
 
 Create sticky / fixed / popup bubble and flyout sidebars and add your widgets to it.
 
@@ -133,6 +133,10 @@ Please visit the [plugin documentation page](https://www.aakashweb.com/docs/ulti
 
 
 ## Changelog
+
+### 3.2
+* Fix: Updated fontawesome to the latest version.
+* Fix: Support for WordPress 7.2.
 
 ### 3.1
 * Fix: Hide UFW widgets in legacy widgets preview.
